@@ -809,5 +809,30 @@
     "commonMistake": "Confusing the verb 'disseminate' with the noun 'dissemination' and using the wrong form in a sentence.",
     "slug": "disseminate",
     "topic": "education"
+  },
+  {
+    "word": "ameliorate",
+    "pos": "verb",
+    "definition": "to make something better or more tolerable.",
+    "example": "The new policy aims to <b>ameliorate</b> the quality of rural education.",
+    "exampleAlt": "Teachers' continuous training can <b>ameliorate</b> student engagement.",
+    "difficulty": 2,
+    "collocations": [
+      "ameliorate conditions",
+      "ameliorate problems",
+      "ameliorate disparities",
+      "ameliorate outcomes"
+    ],
+    "synonyms": [
+      "improve",
+      "alleviate"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of it as turning a rough sketch into a polished painting.",
+    "writingTip": "Governments should invest in teacher development to <b>ameliorate</b> the persistent gaps in achievement.",
+    "speakingTip": "pronounced uh-MEE-lee-uh-reyt; you can say, 'I believe technology can <b>ameliorate</b> learning inequalities.'",
+    "commonMistake": "Often confused with 'amplify'; avoid using it to mean 'increase'.",
+    "slug": "ameliorate",
+    "topic": "education"
   }
 ]

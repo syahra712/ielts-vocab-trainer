@@ -614,5 +614,80 @@
     "commonMistake": "Writing it as two words ‘ground breaking’; the correct adjective form is the single word ‘groundbreaking’.",
     "slug": "groundbreaking",
     "topic": "technology"
+  },
+  {
+    "word": "disintermediate",
+    "pos": "verb",
+    "definition": "To remove intermediaries from a process, especially in business or technology.",
+    "example": "The rise of e‑commerce platforms has <b>disintermediated</b> traditional retail chains.",
+    "exampleAlt": "By offering direct‑to‑consumer sales, startups <b>disintermediate</b> the distribution network.",
+    "difficulty": 3,
+    "collocations": [
+      "disintermediate the supply chain",
+      "disintermediate middlemen",
+      "disintermediate traditional retailers",
+      "disintermediate distribution"
+    ],
+    "synonyms": [
+      "streamline",
+      "bypass"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of cutting out the middleman like skipping the line at a coffee shop.",
+    "writingTip": "E‑commerce has <b>disintermediated</b> the retail sector, forcing legacy stores to reinvent their business models.",
+    "speakingTip": "pronounced dis‑in‑ter‑ME‑di‑ate; you can say, 'I believe technology will continue to <b>disintermediate</b> many industries.'",
+    "commonMistake": "Students often confuse it with ‘intermediate’ and misuse the prefix, or try to use it as a noun.",
+    "slug": "disintermediate",
+    "topic": "technology"
+  },
+  {
+    "word": "interoperability",
+    "pos": "noun",
+    "definition": "The ability of different systems or devices to work together seamlessly.",
+    "example": "The success of smart‑city initiatives hinges on the <b>interoperability</b> of various IoT platforms.",
+    "exampleAlt": "Without proper <b>interoperability</b>, healthcare devices cannot exchange patient data efficiently.",
+    "difficulty": 2,
+    "collocations": [
+      "ensure interoperability",
+      "lack of interoperability",
+      "system interoperability",
+      "interoperability standards"
+    ],
+    "synonyms": [
+      "compatibility",
+      "integration"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Like puzzle pieces that fit together without gaps.",
+    "writingTip": "Governments must mandate <b>interoperability</b> across digital services to avoid fragmentation.",
+    "speakingTip": "pronounced in‑ter‑op‑er‑a‑BIL‑i‑ty; you could say, 'One challenge is achieving <b>interoperability</b> among legacy systems.'",
+    "commonMistake": "Using ‘interoperable’ as a verb; the correct noun is ‘interoperability’.",
+    "slug": "interoperability",
+    "topic": "technology"
+  },
+  {
+    "word": "cybernetic",
+    "pos": "adjective",
+    "definition": "Relating to the science of communication and control in machines and living organisms.",
+    "example": "The novel explores a <b>cybernetic</b> feedback loop between humans and AI.",
+    "exampleAlt": "Modern drones rely on <b>cybernetic</b> algorithms to adjust flight paths in real time.",
+    "difficulty": 3,
+    "collocations": [
+      "cybernetic systems",
+      "cybernetic control",
+      "cybernetic feedback",
+      "cybernetic theory"
+    ],
+    "synonyms": [
+      "robotic",
+      "automated"
+    ],
+    "ieltsRelevance": "Speaking Part 3",
+    "tutorExplanation": "Imagine a thermostat that talks back to the heater – that’s cybernetic.",
+    "writingTip": "The proliferation of <b>cybernetic</b> technologies blurs the line between biological and mechanical agency.",
+    "speakingTip": "pronounced sy‑ber‑NET‑ic; try, 'I think <b>cybernetic</b> advancements will redefine human interaction with machines.'",
+    "commonMistake": "Confusing it with the generic term ‘cyber’; students often drop the ‘‑netic’ suffix.",
+    "slug": "cybernetic",
+    "topic": "technology"
   }
 ]

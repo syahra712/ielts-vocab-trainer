@@ -710,5 +710,105 @@
     "commonMistake": "Students often use 'mortality' instead of 'morbidity', confusing death rates with disease rates.",
     "slug": "morbidity",
     "topic": "health"
+  },
+  {
+    "word": "Incidence",
+    "pos": "n.",
+    "definition": "The rate at which new cases of a disease occur in a specific population during a defined period.",
+    "example": "The <b>incidence</b> of diabetes has risen sharply in urban areas over the past decade.",
+    "exampleAlt": "Public health officials monitor the <b>incidence</b> to allocate resources effectively.",
+    "difficulty": 1,
+    "collocations": [
+      "high incidence",
+      "incidence rate",
+      "incidence of",
+      "rising incidence"
+    ],
+    "synonyms": [
+      "occurrence",
+      "frequency"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of 'incidence' as the new arrivals at a party – how many fresh guests show up.",
+    "writingTip": "Despite extensive research, the <b>incidence</b> of hypertension remains alarmingly high in low‑income countries.",
+    "speakingTip": "pronounced in-SID-ens; you can say, \"The <b>incidence</b> of heart disease is influenced by lifestyle choices.\"",
+    "commonMistake": "Confusing 'incidence' with 'prevalence'; incidence counts new cases, prevalence counts total existing cases.",
+    "slug": "incidence",
+    "topic": "health"
+  },
+  {
+    "word": "Mortality",
+    "pos": "n.",
+    "definition": "The number of deaths in a given population during a specific time frame.",
+    "example": "Air pollution has contributed to a rise in <b>mortality</b> among the elderly.",
+    "exampleAlt": "The study compared infant <b>mortality</b> rates across different regions.",
+    "difficulty": 1,
+    "collocations": [
+      "mortality rate",
+      "infant mortality",
+      "mortality risk",
+      "mortality statistics"
+    ],
+    "synonyms": [
+      "death rate",
+      "fatality"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Mortality is like the final tally of a game – how many players have been eliminated.",
+    "writingTip": "The essay should consider how rising air pollution contributes to increased <b>mortality</b> across megacities.",
+    "speakingTip": "pronounced mor-TAL-i-tee; you might say, \"Reducing smoking can lower national <b>mortality</b>.\"",
+    "commonMistake": "Using 'mortality' for non‑human contexts such as 'plant mortality' without specifying the subject can sound vague.",
+    "slug": "mortality",
+    "topic": "health"
+  },
+  {
+    "word": "Vulnerable",
+    "pos": "adj.",
+    "definition": "Easily harmed or affected by external factors.",
+    "example": "Elderly individuals are a <b>vulnerable</b> group during flu season.",
+    "exampleAlt": "Children in low‑income families are particularly <b>vulnerable</b> to malnutrition.",
+    "difficulty": 2,
+    "collocations": [
+      "vulnerable population",
+      "vulnerable groups",
+      "vulnerable to",
+      "highly vulnerable"
+    ],
+    "synonyms": [
+      "susceptible",
+      "exposed"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "If a plant is fragile in a storm, it's vulnerable – it can be easily damaged.",
+    "writingTip": "Elderly individuals constitute a <b>vulnerable</b> demographic that requires targeted health interventions.",
+    "speakingTip": "pronounced VUL-ner-uh-buhl; a natural answer could be, \"Certain <b>vulnerable</b> populations need more preventive care.\"",
+    "commonMistake": "Pairing with the wrong preposition – it should be 'vulnerable to' not 'vulnerable for'.",
+    "slug": "vulnerable",
+    "topic": "health"
+  },
+  {
+    "word": "Prophylaxis",
+    "pos": "n.",
+    "definition": "Action taken to prevent disease, especially by using medication or vaccination.",
+    "example": "Vaccination is an effective form of <b>prophylaxis</b> against measles.",
+    "exampleAlt": "Doctors recommend daily aspirin as a prophylaxis for heart disease in high‑risk patients.",
+    "difficulty": 2,
+    "collocations": [
+      "preventive prophylaxis",
+      "prophylaxis against",
+      "medical prophylaxis",
+      "prophylaxis measures"
+    ],
+    "synonyms": [
+      "prevention",
+      "preventive measure"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Prophylaxis is like putting on sunscreen before you go out – a pre‑emptive shield.",
+    "writingTip": "Vaccination programs serve as a crucial form of <b>prophylaxis</b> against viral outbreaks.",
+    "speakingTip": "pronounced pro‑fuh‑LAY‑sis; you could say, \"Regular dental check‑ups act as <b>prophylaxis</b> for gum disease.\"",
+    "commonMistake": "Confusing the noun 'prophylaxis' with the adjective 'prophylactic'; use the correct form for the sentence.",
+    "slug": "prophylaxis",
+    "topic": "health"
   }
 ]

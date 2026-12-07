@@ -796,5 +796,55 @@
     "commonMistake": "Treating *milieu* as a verb or confusing it with *milieu*’s plural form; the word is singular and often paired with ‘the’.",
     "slug": "milieu",
     "topic": "society"
+  },
+  {
+    "word": "Multiculturalism",
+    "pos": "noun",
+    "definition": "The coexistence of diverse cultural groups within a society.",
+    "example": "The policy encourages <b>multiculturalism</b> by funding community festivals.",
+    "exampleAlt": "Critics argue that <b>multiculturalism</b> can dilute national identity.",
+    "difficulty": 2,
+    "collocations": [
+      "cultural diversity",
+      "multicultural societies",
+      "multicultural policy",
+      "multicultural integration"
+    ],
+    "synonyms": [
+      "cultural pluralism",
+      "cultural diversity"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of a pot where many spices simmer together – that’s multiculturalism.",
+    "writingTip": "A well‑implemented <b>multiculturalism</b> programme can foster social harmony in rapidly changing cities.",
+    "speakingTip": "pronounced mul-tee-KUL-chuh-RI-zuhm; you can say, 'In many Western nations, multiculturalism is both celebrated and contested.'",
+    "commonMistake": "Often confused with 'multicultural' as an adjective; remember the noun form ends with -ism.",
+    "slug": "multiculturalism",
+    "topic": "society"
+  },
+  {
+    "word": "Patriarchal",
+    "pos": "adjective",
+    "definition": "Relating to a social system where men hold primary power.",
+    "example": "The novel depicts a <b>patriarchal</b> village where women have limited rights.",
+    "exampleAlt": "<b>Patriarchal</b> institutions often resist gender‑equal reforms.",
+    "difficulty": 2,
+    "collocations": [
+      "patriarchal system",
+      "patriarchal norms",
+      "patriarchal society",
+      "patriarchal values"
+    ],
+    "synonyms": [
+      "male‑dominated",
+      "paternalistic"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Imagine a family where the father decides everything – that’s a patriarchal setup.",
+    "writingTip": "Many developing countries still grapple with <b>patriarchal</b> attitudes that hinder women's participation in the workforce.",
+    "speakingTip": "pronounced PAY-tree-AR-kuh-l; try, 'Some argue that the legal framework remains patriarchal despite progress.'",
+    "commonMistake": "Mixing up with 'patriarchic'; the latter is rarely used in modern contexts.",
+    "slug": "patriarchal",
+    "topic": "society"
   }
 ]
