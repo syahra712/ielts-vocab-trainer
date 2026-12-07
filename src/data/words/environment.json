@@ -560,5 +560,80 @@
     "commonMistake": "Do not pair with 'to' – say 'recalcitrant against' or simply 'recalcitrant' without a preposition.",
     "slug": "recalcitrant",
     "topic": "environment"
+  },
+  {
+    "word": "Anthropocentric",
+    "pos": "adj.",
+    "definition": "Viewing humans as the central or most important element of the world.",
+    "example": "Policies that are <b>anthropocentric</b> often neglect the needs of wildlife.",
+    "exampleAlt": "An <b>anthropocentric</b> outlook can justify extensive resource extraction.",
+    "difficulty": 2,
+    "collocations": [
+      "anthropocentric view",
+      "anthropocentric bias",
+      "anthropocentric approach",
+      "anthropocentric mindset"
+    ],
+    "synonyms": [
+      "human‑centric",
+      "human‑oriented"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of it as putting humans on the throne of nature.",
+    "writingTip": "Governments should shift from a <b>anthropocentric</b> policy framework to one that prioritises ecosystem health.",
+    "speakingTip": "pronounced an‑THRO‑po‑cen‑tric; you can say, 'I believe many environmental policies remain too anthropocentric.'",
+    "commonMistake": "Often confused with 'anthropogenic'; 'anthropocentric' describes a human‑centered viewpoint, not human‑caused emissions.",
+    "slug": "anthropocentric",
+    "topic": "environment"
+  },
+  {
+    "word": "Biophilic",
+    "pos": "adj.",
+    "definition": "Relating to the innate human affinity for nature.",
+    "example": "Urban planners are increasingly incorporating <b>biophilic</b> design elements such as green roofs.",
+    "exampleAlt": "A <b>biophilic</b> workplace can boost employee wellbeing.",
+    "difficulty": 2,
+    "collocations": [
+      "biophilic design",
+      "biophilic architecture",
+      "biophilic elements",
+      "biophilic environment"
+    ],
+    "synonyms": [
+      "nature‑loving",
+      "eco‑friendly"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Imagine a magnet that pulls you toward trees—that's biophilic.",
+    "writingTip": "Integrating <b>biophilic</b> principles into cityscapes can mitigate the psychological impacts of urbanisation.",
+    "speakingTip": "pronounced BY‑o‑fil‑ic; you could answer, 'I think biophilic design helps cities feel more livable.'",
+    "commonMistake": "Students sometimes use it as a noun; remember it's an adjective, so pair it with a noun like 'design' or 'environment'.",
+    "slug": "biophilic",
+    "topic": "environment"
+  },
+  {
+    "word": "Exacerbate",
+    "pos": "v.",
+    "definition": "To make a problem or negative situation worse.",
+    "example": "Deforestation can <b>exacerbate</b> climate change by releasing stored carbon.",
+    "exampleAlt": "Ignoring water pollution only <b>exacerbates</b> health hazards for local communities.",
+    "difficulty": 2,
+    "collocations": [
+      "exacerbate the problem",
+      "exacerbate tensions",
+      "exacerbate effects",
+      "exacerbate risks"
+    ],
+    "synonyms": [
+      "worsen",
+      "intensify"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "It's like adding fuel to an already burning fire.",
+    "writingTip": "Failure to enforce stricter regulations may <b>exacerbate</b> the degradation of marine ecosystems.",
+    "speakingTip": "pronounced eg‑ZAS‑uh‑bayt; you can say, 'Industrial waste exacerbates river pollution.'",
+    "commonMistake": "Often paired with 'to' instead of a direct object; say 'exacerbate pollution' not 'exacerbate to pollution'.",
+    "slug": "exacerbate",
+    "topic": "environment"
   }
 ]

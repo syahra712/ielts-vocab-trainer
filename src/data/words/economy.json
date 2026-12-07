@@ -760,5 +760,80 @@
     "commonMistake": "Confusing with ‘heterogeneous’; heterodox refers to ideas, not variety in composition.",
     "slug": "heterodox",
     "topic": "economy"
+  },
+  {
+    "word": "Arbitrage",
+    "pos": "noun",
+    "definition": "The practice of buying an asset in one market and simultaneously selling it in another at a higher price to profit from price differences.",
+    "example": "Investors often seek <b>arbitrage</b> opportunities when price discrepancies arise between the London and New York stock exchanges.",
+    "exampleAlt": "The hedge fund's profit stemmed from a clever <b>arbitrage</b> strategy exploiting currency differentials.",
+    "difficulty": 3,
+    "collocations": [
+      "risk arbitrage",
+      "statistical arbitrage",
+      "arbitrage opportunity",
+      "arbitrage strategy"
+    ],
+    "synonyms": [
+      "exploitation",
+      "speculation"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of arbitrage as a clever shopper who buys a gadget cheap in one shop and sells it for more in another without anyone noticing.",
+    "writingTip": "Governments should monitor <b>arbitrage</b> activities to ensure they do not undermine market fairness in international trade.",
+    "speakingTip": "pronounced ar-buh-RAHZH – you can say, \"Many economists argue that strict regulation reduces harmful <b>arbitrage</b> across borders.\"",
+    "commonMistake": "Students often add an article before the word (e.g., \"a arbitrage\"), but it is uncountable; say \"an arbitrage opportunity\" instead.",
+    "slug": "arbitrage",
+    "topic": "economy"
+  },
+  {
+    "word": "Externalities",
+    "pos": "noun",
+    "definition": "Side effects of economic activity that affect third parties who are not directly involved in the transaction.",
+    "example": "Construction of the highway generated significant <b>externalities</b> for nearby residents, including increased noise and air pollution.",
+    "exampleAlt": "Vaccination programmes produce positive <b>externalities</b> by protecting those who are unvaccinated.",
+    "difficulty": 2,
+    "collocations": [
+      "positive externalities",
+      "negative externalities",
+      "externalities problem",
+      "externalities of"
+    ],
+    "synonyms": [
+      "spillovers",
+      "side effects"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Imagine a firework that lights up the sky; the sparkle is the benefit, but the loud bang that disturbs the neighbours is an externality.",
+    "writingTip": "Policymakers must weigh the <b>externalities</b> of industrial expansion against the need for job creation.",
+    "speakingTip": "pronounced eks-TER-nal-i-teez – you could answer, \"The government should tax activities that create negative <b>externalities</b> to internalise their costs.\"",
+    "commonMistake": "Confusing \"externalities\" with \"external\" adjectives; the word is always a noun and needs a plural verb (e.g., \"externalities are\" not \"externalities is\").",
+    "slug": "externalities",
+    "topic": "economy"
+  },
+  {
+    "word": "Elasticity",
+    "pos": "noun",
+    "definition": "A measure of how much the quantity demanded or supplied of a good responds to changes in price or income.",
+    "example": "The steep <b>elasticity</b> of demand for luxury cars means a small price increase can cause a large drop in sales.",
+    "exampleAlt": "Economists use price <b>elasticity</b> to predict how a new tax will affect consumer behaviour.",
+    "difficulty": 2,
+    "collocations": [
+      "price elasticity",
+      "elasticity of demand",
+      "elasticity coefficient",
+      "elasticity measure"
+    ],
+    "synonyms": [
+      "responsiveness",
+      "sensitivity"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of elasticity like a rubber band – the more stretchy it is, the more it reacts when you pull it.",
+    "writingTip": "When assessing tax policies, consider the <b>elasticity</b> of the affected goods to estimate revenue impact.",
+    "speakingTip": "pronounced ee-LAS-tis-i-tee – you might say, \"If the <b>elasticity</b> of gasoline demand is low, a tax hike will have limited effect on consumption.\"",
+    "commonMistake": "Using \"elastic\" as a noun; the correct term for the concept is \"elasticity,\" not \"elasticity\" as an adjective in this context.",
+    "slug": "elasticity",
+    "topic": "economy"
   }
 ]

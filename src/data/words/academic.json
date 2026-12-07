@@ -838,5 +838,105 @@
     "commonMistake": "Mixing up 'exemplary' with 'exemplified'; the former describes quality, the latter describes the act of giving an example.",
     "slug": "exemplary",
     "topic": "academic"
+  },
+  {
+    "word": "Exegesis",
+    "pos": "n.",
+    "definition": "A critical interpretation of a text, especially literary or religious.",
+    "example": "In recent debates, scholars have offered a detailed <b>exegesis</b> of the policy's underlying assumptions.",
+    "exampleAlt": "The professor's <b>exegesis</b> clarified the ambiguous passages of the novel.",
+    "difficulty": 2,
+    "collocations": [
+      "biblical exegesis",
+      "critical exegesis",
+      "exegesis of the text",
+      "historical exegesis"
+    ],
+    "synonyms": [
+      "interpretation",
+      "analysis"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of exegesis as a detective who unravels hidden clues in a manuscript.",
+    "writingTip": "A thorough <b>exegesis</b> of the data strengthens the essay's credibility.",
+    "speakingTip": "pronounced eg-ZEE-sis; you could say, \"The professor's <b>exegesis</b> sheds light on the controversy.\"",
+    "commonMistake": "Students often confuse exegesis with a simple summary, forgetting it requires deep analysis.",
+    "slug": "exegesis",
+    "topic": "academic"
+  },
+  {
+    "word": "Synthesis",
+    "pos": "n.",
+    "definition": "The process of combining separate ideas or findings into a unified whole.",
+    "example": "A robust <b>synthesis</b> of the research findings reveals a clear pattern of improvement.",
+    "exampleAlt": "The essay's strength lies in its effective <b>synthesis</b> of theory and practice.",
+    "difficulty": 2,
+    "collocations": [
+      "theoretical synthesis",
+      "data synthesis",
+      "synthetic approach",
+      "synthesis of ideas"
+    ],
+    "synonyms": [
+      "integration",
+      "combination"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Synthesis is like mixing colors on a palette to create a new hue.",
+    "writingTip": "Effective <b>synthesis</b> of the sources allows you to present a compelling argument.",
+    "speakingTip": "pronounced sin-THUH-sis; try, \"When you perform a <b>synthesis</b> of the arguments, you see the bigger picture.\"",
+    "commonMistake": "Using 'synthesis' as a verb incorrectly; remember the noun form unless you use the verb 'synthesize'.",
+    "slug": "synthesis",
+    "topic": "academic"
+  },
+  {
+    "word": "Methodology",
+    "pos": "n.",
+    "definition": "A system of methods used in a particular area of study or research.",
+    "example": "The essay's strength lies in its clear <b>methodology</b>, which outlines how data were collected and analysed.",
+    "exampleAlt": "A transparent <b>methodology</b> enhances the credibility of any academic paper.",
+    "difficulty": 2,
+    "collocations": [
+      "qualitative methodology",
+      "robust methodology",
+      "research methodology",
+      "methodology section"
+    ],
+    "synonyms": [
+      "approach",
+      "procedure"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Methodology is the recipe that tells you how to bake the research cake.",
+    "writingTip": "A well‑structured <b>methodology</b> paragraph should detail the steps taken to answer the research question.",
+    "speakingTip": "pronounced meth-uh-DAW-lee; you could answer, \"The study's <b>methodology</b> combines surveys with interviews for richer insight.\"",
+    "commonMistake": "Confusing methodology with methods; methodology is the overall plan, not the individual tools.",
+    "slug": "methodology",
+    "topic": "academic"
+  },
+  {
+    "word": "Exposition",
+    "pos": "n.",
+    "definition": "A comprehensive explanation or description of an idea or theory.",
+    "example": "A clear <b>exposition</b> of the concept helps the reader grasp the subsequent arguments.",
+    "exampleAlt": "The lecturer's <b>exposition</b> made the complex idea accessible to all students.",
+    "difficulty": 2,
+    "collocations": [
+      "detailed exposition",
+      "exposition of the theory",
+      "clear exposition",
+      "exposition chapter"
+    ],
+    "synonyms": [
+      "explanation",
+      "presentation"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Exposition is like the narrator laying out the map before the journey begins.",
+    "writingTip": "Begin your essay with a concise <b>exposition</b> that outlines the main issue.",
+    "speakingTip": "pronounced eks-puh-ZISH-uhn; say, \"The lecturer's <b>exposition</b> made the complex idea accessible.\"",
+    "commonMistake": "Leaving out the required preposition; say 'exposition of' rather than just 'exposition' alone.",
+    "slug": "exposition",
+    "topic": "academic"
   }
 ]
