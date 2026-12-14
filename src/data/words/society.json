@@ -796,5 +796,57 @@
     "commonMistake": "Treating *milieu* as a verb or confusing it with *milieu*’s plural form; the word is singular and often paired with ‘the’.",
     "slug": "milieu",
     "topic": "society"
+  },
+  {
+    "word": "Camaraderie",
+    "pos": "noun",
+    "definition": "A feeling of mutual trust and friendship among people who spend a lot of time together.",
+    "example": "The team's success was largely due to the <b>camaraderie</b> that developed during the long training sessions.",
+    "exampleAlt": "She cherished the <b>camaraderie</b> she felt with her fellow volunteers at the community centre.",
+    "difficulty": 2,
+    "collocations": [
+      "build camaraderie",
+      "foster camaraderie",
+      "team camaraderie",
+      "spirit of camaraderie"
+    ],
+    "synonyms": [
+      "friendship",
+      "rapport",
+      "bonding"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of it as the glue that holds a group together, like the bond between teammates on a football field.",
+    "writingTip": "In societies where <b>camaraderie</b> thrives, social cohesion tends to be stronger, reducing feelings of isolation.",
+    "speakingTip": "pronounced kuh-MAR-uh-duh-ree; you can say, 'I believe <b>camaraderie</b> is essential for a healthy community.'",
+    "commonMistake": "Often confused with 'comradeship', but 'camaraderie' emphasizes informal friendliness rather than political alliance.",
+    "slug": "camaraderie",
+    "topic": "society"
+  },
+  {
+    "word": "Communalism",
+    "pos": "noun",
+    "definition": "A belief or practice that emphasizes the importance of community and collective ownership over individual interests.",
+    "example": "Some rural villages adopt <b>communalism</b> to manage shared resources like water and farmland.",
+    "exampleAlt": "Critics argue that extreme <b>communalism</b> can suppress personal freedoms.",
+    "difficulty": 3,
+    "collocations": [
+      "political communalism",
+      "cultural communalism",
+      "communalism movement",
+      "roots of communalism"
+    ],
+    "synonyms": [
+      "collectivism",
+      "community orientation",
+      "communitarianism"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of a potluck where everyone brings a dish; the focus is on the group, not the individual.",
+    "writingTip": "When discussing societal values, you could write, 'A shift towards <b>communalism</b> may counteract rising individualism.'",
+    "speakingTip": "pronounced kuh-MYOO-nuh-lizm; you can insert it by saying, 'In some societies, <b>communalism</b> shapes social policy.'",
+    "commonMistake": "Confused with 'communism'; unlike communism, communalism does not necessarily advocate for state control.",
+    "slug": "communalism",
+    "topic": "society"
   }
 ]

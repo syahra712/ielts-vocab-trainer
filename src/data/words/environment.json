@@ -560,5 +560,130 @@
     "commonMistake": "Do not pair with 'to' – say 'recalcitrant against' or simply 'recalcitrant' without a preposition.",
     "slug": "recalcitrant",
     "topic": "environment"
+  },
+  {
+    "word": "Ecocentric",
+    "pos": "adj.",
+    "definition": "Viewing human activity as subordinate to the natural environment.",
+    "example": "Policies that adopt an <b>ecocentric</b> approach prioritize wildlife over industrial development.",
+    "exampleAlt": "An <b>ecocentric</b> mindset encourages cities to expand green spaces rather than roads.",
+    "difficulty": 2,
+    "collocations": [
+      "ecocentric perspective",
+      "ecocentric policies",
+      "ecocentric worldview",
+      "ecocentric ethic"
+    ],
+    "synonyms": [
+      "environment‑centric",
+      "nature‑oriented"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of it like a camera that always points at nature instead of people.",
+    "writingTip": "Governments should embed <b>ecocentric</b> principles in urban planning to safeguard biodiversity.",
+    "speakingTip": "pronounced ee‑koh‑SEN‑trik – you can say, \"From an <b>ecocentric</b> viewpoint, preserving forests is essential.\"",
+    "commonMistake": "Using it to mean merely ‘eco‑friendly’; it actually denotes a nature‑first worldview.",
+    "slug": "ecocentric",
+    "topic": "environment"
+  },
+  {
+    "word": "Anthropocentric",
+    "pos": "adj.",
+    "definition": "Considering humans as the central or most important element in the world.",
+    "example": "The debate often pits <b>anthropocentric</b> interests against those of endangered species.",
+    "exampleAlt": "A strictly <b>anthropocentric</b> policy may ignore long‑term ecological costs.",
+    "difficulty": 2,
+    "collocations": [
+      "anthropocentric bias",
+      "anthropocentric view",
+      "anthropocentric mindset",
+      "anthropocentric exploitation"
+    ],
+    "synonyms": [
+      "human‑centered",
+      "human‑oriented"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Like a selfie‑stick that only captures yourself, not the background.",
+    "writingTip": "Critics argue that a purely <b>anthropocentric</b> development model is unsustainable in the long run.",
+    "speakingTip": "pronounced an‑thro‑puh‑SEN‑trik – try, \"Many argue that an <b>anthropocentric</b> outlook fuels climate change.\"",
+    "commonMistake": "Confusing it with ‘anthropogenic’, which describes human‑caused processes.",
+    "slug": "anthropocentric",
+    "topic": "environment"
+  },
+  {
+    "word": "Biocapacity",
+    "pos": "n.",
+    "definition": "The capacity of an ecosystem to generate renewable resources and absorb wastes.",
+    "example": "China’s rapid growth has pushed its consumption beyond its <b>biocapacity</b>.",
+    "exampleAlt": "When a country’s demand exceeds its <b>biocapacity</b>, it incurs an ecological deficit.",
+    "difficulty": 3,
+    "collocations": [
+      "global biocapacity",
+      "regional biocapacity",
+      "exceeds biocapacity",
+      "biocapacity deficit"
+    ],
+    "synonyms": [
+      "ecological capacity",
+      "environmental carrying capacity"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of Earth’s natural budget as a bank account – that’s its biocapacity.",
+    "writingTip": "If nations operate within their <b>biocapacity</b>, future generations will inherit a healthier planet.",
+    "speakingTip": "pronounced BY‑oh‑ca‑puh‑tee – you might say, \"Many countries are living beyond their <b>biocapacity</b>, leading to resource strain.\"",
+    "commonMistake": "Using it as a synonym for ‘biodiversity’; biocapacity refers to overall resource balance, not species variety.",
+    "slug": "biocapacity",
+    "topic": "environment"
+  },
+  {
+    "word": "Photosynthetic",
+    "pos": "adj.",
+    "definition": "Relating to the process by which green plants convert light into chemical energy.",
+    "example": "Algae with high <b>photosynthetic</b> efficiency can be harvested for bio‑fuel production.",
+    "exampleAlt": "A <b>photosynthetic</b> organism captures sunlight to synthesize its own food.",
+    "difficulty": 1,
+    "collocations": [
+      "photosynthetic efficiency",
+      "photosynthetic organisms",
+      "photosynthetic rate",
+      "photosynthetic pathway"
+    ],
+    "synonyms": [
+      "light‑driven",
+      "chlorophyll‑based"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Plants are tiny solar panels – that’s what photosynthetic means.",
+    "writingTip": "Investing in <b>photosynthetic</b> technologies could reduce reliance on fossil fuels.",
+    "speakingTip": "pronounced foh‑toh‑SIN‑thuh‑tik – you could answer, \"Increasing <b>photosynthetic</b> activity in crops may boost food security.\"",
+    "commonMistake": "Applying the term to animals; only plants and some microbes are photosynthetic.",
+    "slug": "photosynthetic",
+    "topic": "environment"
+  },
+  {
+    "word": "Climate‑resilient",
+    "pos": "adj.",
+    "definition": "Able to withstand or recover quickly from climate‑related stresses.",
+    "example": "Coastal towns are building <b>climate‑resilient</b> infrastructure to combat rising sea levels.",
+    "exampleAlt": "Farmers are adopting <b>climate‑resilient</b> crops that tolerate drought.",
+    "difficulty": 2,
+    "collocations": [
+      "climate‑resilient infrastructure",
+      "climate‑resilient crops",
+      "climate‑resilient communities",
+      "climate‑resilient strategies"
+    ],
+    "synonyms": [
+      "climate‑adaptable",
+      "weather‑proof"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Like a rubber tree that bends but doesn’t break in a storm.",
+    "writingTip": "Investing in <b>climate‑resilient</b> systems safeguards economies against extreme weather events.",
+    "speakingTip": "pronounced KLY‑ma‑tuh REZ‑uh‑luhnt – you might say, \"Developing <b>climate‑resilient</b> solutions is crucial for vulnerable nations.\"",
+    "commonMistake": "Pairing with the wrong preposition, e.g., saying “resilient to climate” instead of “climate‑resilient.”",
+    "slug": "climate-resilient",
+    "topic": "environment"
   }
 ]

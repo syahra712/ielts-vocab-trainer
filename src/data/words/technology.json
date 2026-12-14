@@ -614,5 +614,55 @@
     "commonMistake": "Writing it as two words ‘ground breaking’; the correct adjective form is the single word ‘groundbreaking’.",
     "slug": "groundbreaking",
     "topic": "technology"
+  },
+  {
+    "word": "Pervasive",
+    "pos": "adj.",
+    "definition": "Existing or spreading widely throughout a particular area or group.",
+    "example": "The <b>pervasive</b> use of smartphones has transformed how we communicate.",
+    "exampleAlt": "Even in remote villages, the <b>pervasive</b> influence of social media is evident.",
+    "difficulty": 2,
+    "collocations": [
+      "pervasive influence",
+      "pervasive presence",
+      "pervasive technology",
+      "pervasive impact"
+    ],
+    "synonyms": [
+      "widespread",
+      "omnipresent"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of it like a scent that fills an entire room – the word describes something that’s everywhere.",
+    "writingTip": "Governments must address the <b>pervasive</b> digital divide that leaves many citizens offline.",
+    "speakingTip": "pronounced per-VEY-siv; you can say, 'I think the <b>pervasive</b> nature of AI will reshape jobs.'",
+    "commonMistake": "Often confused with 'prevalent'; 'pervasive' emphasizes spreading throughout, not just being common.",
+    "slug": "pervasive",
+    "topic": "technology"
+  },
+  {
+    "word": "Interoperability",
+    "pos": "noun",
+    "definition": "The ability of different systems, devices, or applications to work together smoothly.",
+    "example": "Achieving <b>interoperability</b> between legacy and cloud platforms is a major challenge for enterprises.",
+    "exampleAlt": "The <b>interoperability</b> of health‑care databases enables doctors to share patient records instantly.",
+    "difficulty": 3,
+    "collocations": [
+      "system interoperability",
+      "interoperability standards",
+      "enhanced interoperability",
+      "interoperability challenges"
+    ],
+    "synonyms": [
+      "compatibility",
+      "integration"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Imagine Lego bricks of different shapes fitting together – that’s interoperability.",
+    "writingTip": "Policymakers should mandate <b>interoperability</b> standards to ensure that emerging technologies can communicate seamlessly.",
+    "speakingTip": "pronounced inter‑uh‑puh‑ra-BIL-i-tee; you could answer, 'Without proper <b>interoperability</b>, new devices remain isolated.'",
+    "commonMistake": "Often misspelled as 'interoperibility' or used with the wrong preposition ('interoperability of' vs. 'interoperability between').",
+    "slug": "interoperability",
+    "topic": "technology"
   }
 ]

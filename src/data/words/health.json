@@ -710,5 +710,80 @@
     "commonMistake": "Students often use 'mortality' instead of 'morbidity', confusing death rates with disease rates.",
     "slug": "morbidity",
     "topic": "health"
+  },
+  {
+    "word": "Therapeutic",
+    "pos": "adj.",
+    "definition": "Relating to the treatment or healing of disease.",
+    "example": "The doctor prescribed a <b>therapeutic</b> regimen that combined medication with physiotherapy.",
+    "exampleAlt": "Many patients reported a <b>therapeutic</b> effect after the weekly counseling sessions.",
+    "difficulty": 2,
+    "collocations": [
+      "therapeutic intervention",
+      "therapeutic effect",
+      "therapeutic approach",
+      "therapeutic benefits"
+    ],
+    "synonyms": [
+      "curative",
+      "healing"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of a 'therapy' session; anything that helps you feel better is therapeutic.",
+    "writingTip": "Governments should invest in <b>therapeutic</b> programs that address both physical and mental health.",
+    "speakingTip": "pronounced THER‑uh‑PEUT‑ik; you can say, 'I find yoga to be highly therapeutic because it reduces stress.'",
+    "commonMistake": "Often confused with 'therapeutically' used as an adverb; use the adjective form before a noun.",
+    "slug": "therapeutic",
+    "topic": "health"
+  },
+  {
+    "word": "Pharmacovigilance",
+    "pos": "n.",
+    "definition": "The science of detecting, assessing, and preventing adverse effects of medicines.",
+    "example": "The agency's <b>pharmacovigilance</b> unit monitors drug safety reports from hospitals nationwide.",
+    "exampleAlt": "Effective <b>pharmacovigilance</b> can prevent costly drug recalls.",
+    "difficulty": 3,
+    "collocations": [
+      "pharmacovigilance system",
+      "pharmacovigilance activities",
+      "pharmacovigilance data",
+      "pharmacovigilance program"
+    ],
+    "synonyms": [
+      "drug safety monitoring",
+      "medicinal surveillance"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Imagine a watchdog that keeps an eye on every pill you take—that's pharmacovigilance.",
+    "writingTip": "Robust <b>pharmacovigilance</b> is essential for safeguarding public health in the face of new pharmaceuticals.",
+    "speakingTip": "pronounced fahr‑mah‑koh‑VIG‑i‑luhns; you could answer, 'I believe strong pharmacovigilance is crucial for maintaining trust in healthcare systems.'",
+    "commonMistake": "Students sometimes treat it as an adjective; remember it is a noun, so say 'pharmacovigilance is important' and avoid the non‑existent adjective 'pharmacovigilant'.",
+    "slug": "pharmacovigilance",
+    "topic": "health"
+  },
+  {
+    "word": "Biomarker",
+    "pos": "n.",
+    "definition": "A measurable indicator of a biological condition or disease.",
+    "example": "Elevated C‑reactive protein serves as a reliable <b>biomarker</b> for inflammation.",
+    "exampleAlt": "Researchers are searching for a blood <b>biomarker</b> that can detect early‑stage cancer.",
+    "difficulty": 2,
+    "collocations": [
+      "diagnostic biomarker",
+      "prognostic biomarker",
+      "genetic biomarker",
+      "biomarker discovery"
+    ],
+    "synonyms": [
+      "indicator",
+      "marker"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of a traffic sign that tells you what's happening inside the body—that's a biomarker.",
+    "writingTip": "The integration of novel <b>biomarker</b> technologies could revolutionise early disease detection.",
+    "speakingTip": "pronounced BY‑OH‑MAHR‑ker; you might say, 'In my opinion, reliable biomarkers are key to personalized medicine.'",
+    "commonMistake": "Often written as two words 'bio‑marker'; the correct form is the single word 'biomarker'.",
+    "slug": "biomarker",
+    "topic": "health"
   }
 ]

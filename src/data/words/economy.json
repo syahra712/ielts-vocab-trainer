@@ -760,5 +760,55 @@
     "commonMistake": "Confusing with ‘heterogeneous’; heterodox refers to ideas, not variety in composition.",
     "slug": "heterodox",
     "topic": "economy"
+  },
+  {
+    "word": "Pecuniary",
+    "pos": "adj.",
+    "definition": "Relating to or consisting of money.",
+    "example": "The government's <b>pecuniary</b> policy aims to reduce public debt.",
+    "exampleAlt": "Many voters are concerned about the <b>pecuniary</b> impact of tax hikes.",
+    "difficulty": 2,
+    "collocations": [
+      "pecuniary costs",
+      "pecuniary interests",
+      "pecuniary penalties",
+      "pecuniary considerations"
+    ],
+    "synonyms": [
+      "financial",
+      "monetary"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of 'pecuniary' as the fancy cousin of 'money‑related' you’d meet at a finance dinner.",
+    "writingTip": "In discussing tax reforms, you could write: The proposed levy not only raises revenue but also addresses the <b>pecuniary</b> disparities between high‑ and low‑income households.",
+    "speakingTip": "pronounced puh-KYOO-nee-er-ee; you can slip it into a response: 'The <b>pecuniary</b> strain on small businesses is evident after the price surge.'",
+    "commonMistake": "Often confused with 'peculiar'; remember it deals with money, not oddness.",
+    "slug": "pecuniary",
+    "topic": "economy"
+  },
+  {
+    "word": "Mercantile",
+    "pos": "adj.",
+    "definition": "Connected with trade or commerce.",
+    "example": "The city’s <b>mercantile</b> heritage is evident in its bustling markets.",
+    "exampleAlt": "Policies that encourage <b>mercantile</b> activity can boost export earnings.",
+    "difficulty": 2,
+    "collocations": [
+      "mercantile sector",
+      "mercantile activities",
+      "mercantile tradition",
+      "mercantile economy"
+    ],
+    "synonyms": [
+      "commercial",
+      "trading"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Imagine a 'mercantile' town as one where every street is a shopfront.",
+    "writingTip": "When arguing for deregulation, you might say: Reducing bureaucratic hurdles would invigorate the <b>mercantile</b> sector, fostering job creation.",
+    "speakingTip": "pronounced mer-KAN-tl; natural drop: 'Many developing nations rely heavily on a <b>mercantile</b> base to attract foreign investment.'",
+    "commonMistake": "Students sometimes use 'merchant' instead of the adjective 'mercantile'.",
+    "slug": "mercantile",
+    "topic": "economy"
   }
 ]

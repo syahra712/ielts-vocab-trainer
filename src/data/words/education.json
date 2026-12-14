@@ -809,5 +809,31 @@
     "commonMistake": "Confusing the verb 'disseminate' with the noun 'dissemination' and using the wrong form in a sentence.",
     "slug": "disseminate",
     "topic": "education"
+  },
+  {
+    "word": "Instructional",
+    "pos": "adj.",
+    "definition": "Relating to the act or process of teaching.",
+    "example": "The university introduced new <b>instructional</b> materials to support online learning.",
+    "exampleAlt": "Teachers praised the <b>instructional</b> video for its clarity and brevity.",
+    "difficulty": 2,
+    "collocations": [
+      "instructional material",
+      "instructional design",
+      "instructional method",
+      "instructional video"
+    ],
+    "synonyms": [
+      "educational",
+      "teaching",
+      "pedagogic"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of it as the adjective version of ‘instruction’—anything meant to teach.",
+    "writingTip": "In a Task 2 essay you might write: \"Governments should invest in high‑quality <b>instructional</b> resources to narrow the achievement gap between schools.\"",
+    "speakingTip": "pronounced in‑STRUC‑tion‑al – you can slip it into a Speaking answer like: “I believe <b>instructional</b> strategies that cater to different learning styles are essential.”",
+    "commonMistake": "Students often confuse ‘instructional’ with ‘instructive’; the former describes teaching tools, the latter describes something that gives insight.",
+    "slug": "instructional",
+    "topic": "education"
   }
 ]
