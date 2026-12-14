@@ -838,5 +838,31 @@
     "commonMistake": "Mixing up 'exemplary' with 'exemplified'; the former describes quality, the latter describes the act of giving an example.",
     "slug": "exemplary",
     "topic": "academic"
+  },
+  {
+    "word": "Exegesis",
+    "pos": "n.",
+    "definition": "A detailed critical interpretation of a text, especially a religious or literary work.",
+    "example": "The professor praised the student's <b>exegesis</b> of Shakespeare's sonnets for its depth.",
+    "exampleAlt": "Her <b>exegesis</b> revealed hidden political nuances in the ancient manuscript.",
+    "difficulty": 2,
+    "collocations": [
+      "critical exegesis",
+      "exegesis of the text",
+      "detailed exegesis",
+      "literary exegesis"
+    ],
+    "synonyms": [
+      "interpretation",
+      "analysis",
+      "commentary"
+    ],
+    "ieltsRelevance": "Writing Task 2, Speaking Part 3",
+    "tutorExplanation": "Think of exegesis as a forensic dissection of a text, pulling out every clue.",
+    "writingTip": "In an essay, you might write: 'A thorough <b>exegesis</b> of the data demonstrates that the policy’s impact is uneven across regions.'",
+    "speakingTip": "pronounced eg-ZEH-juh-sis; you can say, 'When discussing academic research, a solid <b>exegesis</b> is essential to support your argument.'",
+    "commonMistake": "Students often confuse exegesis with summary, forgetting it requires critical analysis rather than mere description.",
+    "slug": "exegesis",
+    "topic": "academic"
   }
 ]
